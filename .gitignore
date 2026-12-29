@@ -7,11 +7,14 @@
 /文章/
 /汇报/
 /液体透镜三维重建.md
+/.publish/
 
-# Local Python environment and reconstruction output
+# Python environment, build artifacts, and reconstruction output
 /.venv/
+/build/
+/dist/
+*.egg-info/
 /outputs/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-/.publish/

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your research.
+title: "ULDM3R: Extended Depth-of-Field 3D Reconstruction with a Continuous Optical Zoom Microscope"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Junhao
+    affiliation: Shanghai Jiao Tong University
+  - family-names: Huang
+    given-names: Tianqi
+    affiliation: Shanghai Jiao Tong University
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/MingX1ao/ULDM3R

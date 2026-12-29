@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uldm3r"
+version = "0.1.0"
+description = "Extended depth-of-field 3D reconstruction for liquid-lens microscopy videos"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Junhao Wang" },
+    { name = "Tianqi Huang" },
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python-headless>=4.8,<5",
+]
+
+[project.scripts]
+uldm3r = "uldm3r.cli:main"
+
+[project.urls]
+Repository = "https://github.com/MingX1ao/ULDM3R"
+Issues = "https://github.com/MingX1ao/ULDM3R/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

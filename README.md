@@ -14,16 +14,16 @@ ULDM3R reconstructs overlapping structures in microscopy videos acquired with a 
 
 ## Run the sample
 
-Install Python 3.10 or later, then run the following from the repository root.
+Install Python 3.10 or later. From a checkout of this repository, install and run ULDM3R.
 
 ```sh
-python -m pip install -r requirements.txt
-python reconstruct.py assets/shuimian_use.mp4 --output outputs/demo
+python -m pip install .
+uldm3r assets/shuimian_use.mp4 --output outputs/demo
 ```
 
 The output directory contains an extended-depth-of-field PNG and a NumPy depth map for each detected stack, plus `reconstruction.ply`, a colored point cloud that can be opened in a PLY viewer. Each map stores zero-based source frame indices and uses `-1` for background. In the point cloud, `x` and `y` are pixel coordinates and `z` is the source frame index. Converting `z` to physical distance requires a focus calibration.
 
-The command processes all frames and limits the width to 960 pixels by default. Use `--max-width 0` for source resolution. To review options for focus windows, key-frame detection, and manually selected stack starts, run `python reconstruct.py --help`.
+The command processes all frames and limits the width to 960 pixels by default. Use `--max-width 0` for source resolution. Run `uldm3r --help` for focus-window, key-frame, and manual stack options. You can also run the installed package with `python -m uldm3r` or use `python reconstruct.py` from the checkout.
 
 The command-line demo adapts the original research workflow to the included video. In a test at the default resolution, it reconstructed seven focus stacks from the 62-frame clip. The paper and poster report their respective experimental results.
 
@@ -38,3 +38,11 @@ The command-line demo adapts the original research workflow to the included vide
 ## Citation
 
 Junhao Wang and Tianqi Huang. *Extended Depth-of-Field 3D Reconstruction with a Continuous Optical Zoom Microscope*. Poster PO-085, 2025 China Biomedical Engineering Conference & Medical Innovation Summit.
+
+Software citation metadata is available in [CITATION.cff](CITATION.cff).
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and tests.
+
+ULDM3R is distributed under the [MIT License](LICENSE). Copyright (c) 2026 SJTU IT3D Lab.
