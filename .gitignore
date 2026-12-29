@@ -1,0 +1,17 @@
+# Local research material and intermediate data
+/.vscode/
+/Code/
+/DataSheet/
+/IMG/
+/写文章/
+/文章/
+/汇报/
+/液体透镜三维重建.md
+
+# Local Python environment and reconstruction output
+/.venv/
+/outputs/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/.publish/
